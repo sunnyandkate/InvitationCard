@@ -1,6 +1,6 @@
 <footer>
     <div class="footer-container">
-        <p class="copyright">&copy; 2026 sunnyandkate</p>
+        <p class="copyright">&copy; 2027 sunnyandkate</p>
     
         <div class="footer-right">
             <a href="https://sunnyandkate.github.io/legal.html" target="_blank">legal <span>| </span></a>
